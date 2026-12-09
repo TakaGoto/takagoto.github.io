@@ -1,0 +1,43 @@
+---
+layout: default
+title: Murder Board Privacy Policy
+---
+
+<div class="legal-page">
+  <h1>Murder Board Privacy Policy</h1>
+  <p class="last-updated">Last Updated: December 9, 2026</p>
+<p>Effective December 9, 2026.</p>
+<p>Murder Board is made by Terror LLC, an Illinois limited liability company. This page says what the app keeps, where it keeps it, what it sends and how to delete it. Questions go to support@terror-apps.com.</p>
+<h2>No account</h2>
+<p>Murder Board has no account and no sign-in. We never ask for your name, email address or phone number. Murder Board has no advertising, no third-party analytics or crash SDK and no tracking, and we do not sell your data.</p>
+<h2>What stays in your iCloud</h2>
+<p>Your play is stored on your iPhone and in the private iCloud database of your own Apple Account: the cases you opened, your progress in each one, the questions you asked and the answers you got, your notebook, your accusations and scores, your streak, stats, rank and achievements, and your settings. Apple holds this data for you. We cannot read it, and it never passes through our server. It comes back when you reinstall the app on any iPhone signed in to the same Apple Account.</p>
+<p>If iCloud is off for Murder Board, the same data is kept only on your iPhone, and deleting the app deletes it.</p>
+<h2>What goes to our server</h2>
+<p>Daily cases come from our server, which runs on Cloudflare (Workers and a D1 database). Downloading a case sends nothing about you.</p>
+<p>To keep the questions fair and the costs bounded, the app proves to our server that it is a genuine copy of Murder Board on a real Apple device, using Apple's App Attest. App Attest makes a key that never leaves your iPhone. Our server keeps a one-way hash of that key's identifier as the device's identifier. It is not your Apple device identifier, it cannot be traced back to your iPhone, and it changes if you reinstall the app.</p>
+<p>For each device identifier we keep:</p>
+<ul><li>How many questions were asked of each suspect in each case and on each day. We keep the count, never the text of a question.</li><li>Which suspect, motive and evidence each accusation named, so the second accusation is checked against the rules.</li><li>Whether the device has Night Shift and until when. To check this, the app sends the signed purchase record that Apple gives it. We verify Apple's signature, keep the result and do not store the record.</li></ul>
+<h2>Questions to suspects</h2>
+<p>Suspects are played by an AI. When you ask a question, the app sends the question you typed, the earlier questions and answers in that conversation (up to seven), and the case and suspect it is about, to our server. Our server sends them to Anthropic, whose Claude model writes the answer, and streams the answer back to you. Murder Board tells you this and asks you to agree before your first question.</p>
+<p>Our server does not store or log the text of your questions or of the answers. Anthropic receives them as our service provider. Under its commercial terms it does not use them to train its models, and it may keep them for a limited time to detect misuse. Do not type your own personal details into a question.</p>
+<h2>Case pictures and stories</h2>
+<p>Every case, with its people, places, evidence and pictures, is fiction. Cases and pictures are made on our server with AI tools, then checked before they are published. They are not about real people and are made without any data about you.</p>
+<h2>Diagnostics</h2>
+<p>Murder Board uses Apple's MetricKit to send us anonymous reports about crashes, hangs and app performance, and a daily summary of activity, to a server we run. They hold crash and hang stack traces, the device model, the iOS and app versions, how often the app launched and how long it was used. They carry no account, name or device identifier, are not linked to you and are not used to track you. We keep them for 90 days. Apple sends these reports only if you chose to share analytics with app developers in your iPhone settings (Settings, Privacy and Security, Analytics and Improvements). If you did, Apple may also give us totals about app use in App Store Connect, which do not tell us who you are.</p>
+<h2>Purchases</h2>
+<p>Night Shift is sold through the App Store. Apple handles the payment. We never see your name, your Apple Account or your payment details.</p>
+<h2>Who handles the data</h2>
+<ul><li>Apple: iCloud storage, App Attest, purchases and diagnostics.</li><li>Cloudflare: runs our server and database, as our processor. To deliver requests it sees your IP address. We do not store IP addresses in our database.</li><li>Anthropic: writes the suspects' answers, as our service provider.</li></ul>
+<p>Data may be handled in countries other than yours. No one else receives it.</p>
+<h2>How long we keep it</h2>
+<p>Question counts and accusation records are kept for 30 days after the case's day, then deleted. A device identifier with no activity for 30 days is deleted. Diagnostics are kept for 90 days. Your iCloud data stays until you delete it.</p>
+<h2>Deleting your data</h2>
+<ul><li>Your play, in iCloud: open the iPhone Settings app, tap your name, then iCloud, then Manage Account Storage (or Manage Storage), then Murder Board, then Delete Data. Then delete the app. This erases your history on every device.</li><li>What our server holds cannot be connected to you by us, because it is keyed only by a hashed device identifier. It is deleted on the schedule above. You can also write to us to ask for deletion, show or correction of data, and we will help as far as we can identify it.</li><li>Deleting the app or your data does not cancel Night Shift. Cancel it in your Apple Account settings.</li></ul>
+<h2>Children</h2>
+<p>Murder Board is a mystery game about fictional murders, made for adults. It is not directed at children under 13, and we do not knowingly collect data from them.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will post the new text at this address with a new effective date.</p>
+<h2>Contact</h2>
+<p>Terror LLC, support@terror-apps.com.</p>
+</div>
