@@ -5,90 +5,33 @@ title: CrystalLens Privacy Policy
 
 <div class="legal-page">
   <h1>CrystalLens Privacy Policy</h1>
-  <p class="last-updated">Last Updated: March 14, 2026</p>
-
-  <div class="disclaimer">
-    <strong>Disclaimer:</strong> CrystalLens provides crystal and mineral information for entertainment and educational purposes only. It does not provide medical, health, or therapeutic advice. Always consult a qualified healthcare professional for health-related concerns.
-  </div>
-
-  <h2>1. Introduction</h2>
-  <p>CrystalLens is an AI-powered crystal and mineral identification app for iOS. This privacy policy explains how we collect, use, and protect your information when you use CrystalLens.</p>
-
-  <h2>2. Information We Collect</h2>
-
-  <h3>2.1 Account Information</h3>
-  <ul>
-    <li><strong>Apple ID Data:</strong> When you sign in with Apple, we receive your name and email address (or a private relay email if you choose to hide your email). We use this to create and manage your account.</li>
-  </ul>
-
-  <h3>2.2 Photos</h3>
-  <ul>
-    <li><strong>Crystal Photos:</strong> Photos you capture or select from your library are uploaded to our servers for AI-powered crystal identification. These images are stored securely in Cloudflare R2 cloud storage.</li>
-  </ul>
-
-  <h3>2.3 Usage Data</h3>
-  <ul>
-    <li><strong>Scan History:</strong> We store records of your crystal identifications, including results and timestamps.</li>
-    <li><strong>Collection Data:</strong> Crystals you add to your personal collection are stored in your account.</li>
-    <li><strong>Grid Data:</strong> Crystal grids you create and save are associated with your account.</li>
-  </ul>
-
-  <h3>2.4 Information We Do Not Collect</h3>
-  <ul>
-    <li>We do not collect location data</li>
-    <li>We do not collect device identifiers for tracking</li>
-    <li>We do not use third-party analytics or advertising SDKs</li>
-  </ul>
-
-  <h2>3. How We Use Your Information</h2>
-  <ul>
-    <li><strong>Crystal Identification:</strong> Your photos are sent to the Anthropic Claude API for AI-based mineral identification</li>
-    <li><strong>Account Management:</strong> Your Apple ID information is used to authenticate and manage your account</li>
-    <li><strong>App Features:</strong> Your collection, scan history, and grids are stored to provide core app functionality</li>
-  </ul>
-
-  <h2>4. Third-Party Services</h2>
-  <p>CrystalLens uses the following third-party services:</p>
-  <ul>
-    <li><strong>Anthropic Claude API:</strong> Crystal photos are sent to Anthropic for AI identification. <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a></li>
-    <li><strong>Cloudflare R2:</strong> Used for secure image storage. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare Privacy Policy</a></li>
-    <li><strong>Turso:</strong> Used for database storage of account and app data. <a href="https://turso.tech/privacy-policy" target="_blank">Turso Privacy Policy</a></li>
-    <li><strong>Apple Sign In:</strong> Used for authentication. <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></li>
-  </ul>
-
-  <h2>5. Data Storage and Security</h2>
-  <ul>
-    <li>Your data is stored on secure cloud infrastructure (Cloudflare Workers, R2, and Turso database)</li>
-    <li>All data transmission uses HTTPS encryption</li>
-    <li>Photos are stored in Cloudflare R2 with access restricted to your account</li>
-    <li>We do not sell, rent, or share your personal data with third parties for marketing purposes</li>
-  </ul>
-
-  <h2>6. Data Retention and Deletion</h2>
-  <ul>
-    <li>Your data is retained for as long as your account is active</li>
-    <li>You can delete your account at any time from the Settings screen in the app</li>
-    <li>When you delete your account, all associated data — including your profile, scan history, collection, grids, and uploaded photos — is permanently deleted within 30 days</li>
-    <li>Data sent to third-party APIs (e.g., Anthropic) is subject to their respective retention policies</li>
-  </ul>
-
-  <h2>7. Children's Privacy</h2>
-  <p>CrystalLens is not intended for use by children under 13 years of age. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us so we can delete the data.</p>
-
-  <h2>8. Your Rights</h2>
-  <p>You have the right to:</p>
-  <ul>
-    <li><strong>Access:</strong> View your data within the app (collection, scan history, grids)</li>
-    <li><strong>Deletion:</strong> Delete your account and all associated data from the Settings screen</li>
-    <li><strong>Data Portability:</strong> Your scan results and collection data are accessible within the app</li>
-  </ul>
-
-  <h2>9. Changes to This Policy</h2>
-  <p>We may update this privacy policy from time to time. Changes will be reflected with an updated "Last Updated" date at the top of this page.</p>
-
-  <h2>10. Contact</h2>
-  <p>For questions about this privacy policy or CrystalLens's data practices, please contact us at <a href="mailto:support@crystallens.app">support@crystallens.app</a>.</p>
-
-  <hr>
-  <p><em>This privacy policy applies to the CrystalLens iOS application.</em></p>
+  <p class="last-updated">Last Updated: December 9, 2026</p>
+<p>CrystalLens is a crystal identification app for iPhone, made by Terror LLC, an Illinois limited liability company ("we", "us"). This page says what the app does with your information. The short version: your collection, grids and scan history are kept in your own iCloud, we keep a small account on our server, and when you scan a stone the photo is sent to an AI service to get an answer and is not kept by us.</p>
+<h2>What stays in your iCloud</h2>
+<p>CrystalLens keeps these on your iPhone and syncs them through your iCloud account, in the app's private iCloud database that only you can read:</p>
+<ul><li>your collection: the crystals you own or want, with quantity, notes, where and when you got them, and any photo you added</li><li>your saved crystal grids, including which grid you pinned</li><li>your scan history: each answer, whether you added it to your collection, and the first photo of each scan, shrunk to a small size</li></ul>
+<p>We cannot see this data and we do not receive it. It uses your iCloud storage. If iCloud is off, CrystalLens still works on the phone and says so in Settings.</p>
+<h2>What we keep on our server</h2>
+<p>CrystalLens has a small server, a Cloudflare Worker with a database, run by us. It holds only what the app needs to work:</p>
+<ul><li>Your account. You sign in with Apple. We store the stable identifier Apple gives the app for you, and the name and email address Apple shares if you allow it (this can be Apple's private relay address). We also store the token Apple gives us so that we can revoke your sign-in with Apple when you delete your account.</li><li>Sign-in sessions. A session is a random token. We store only a scrambled (hashed) copy of it, with its dates. The token on your iPhone is kept in the Keychain and syncs through iCloud Keychain to your other devices.</li><li>Your daily usage: how many scans you have used today, so that we can give you one free scan a day and apply the fair-use limit described in the Terms.</li><li>Your subscription status. After a purchase, restore or launch, the app sends Apple's signed record of your subscription (the product, the dates, and whether it was refunded or revoked) so the server knows whether you have unlimited scans. We do not receive your card or payment details; Apple handles payment.</li><li>Shared reference data: the encyclopedia of crystals and cached pairing suggestions. This is the same for everyone and holds nothing about you.</li></ul>
+<p>The server does not store your photos, your collection, your grids or your scan history.</p>
+<h2>What happens to a scan photo</h2>
+<p>When you scan, CrystalLens shrinks your photos (up to six) and sends them to our server. The server forwards them to Anthropic, PBC, whose Claude model looks at the photos and returns the name, properties and description of the crystal. The photos are used for that one answer and our server then drops them: we do not save them or log them. Anthropic receives the photos in order to produce the answer and handles them under its own terms and privacy policy. A copy of the first photo lives in your scan history in your iCloud, not on our server.</p>
+<p>When you ask for crystal pairings or for suggestions for an intention, the app sends the crystal and the intention text you typed to the same kind of service. Please do not type personal information into an intention.</p>
+<h2>Other things the app uses</h2>
+<ul><li>Camera and photo library. The app asks for the camera so that you can scan a stone, and offers your photo library through the system photo picker when you choose a picture. Photos are only sent when you start a scan. You can turn either off in the iOS Settings app.</li><li>Technical data. Like any server on the internet, ours and its hosting provider, Cloudflare, process your device's IP address and request details to deliver answers and to guard against abuse. We do not use this to build a profile of you.</li><li>iCloud sync can use Apple's silent background notifications to tell the app that data changed. The app shows no push notifications.</li><li>Widgets and Siri. The widgets and Siri shortcuts read the crystal encyclopedia and a small summary of your pinned grid that the app keeps on your iPhone. They do not use the network.</li></ul>
+<h2>What we do not do</h2>
+<ul><li>There are no ads.</li><li>The app contains no advertising, analytics or tracking SDKs.</li><li>We do not sell your information or use it to track you across other apps or websites.</li></ul>
+<h2>Apple's App Analytics</h2>
+<p>Apple may give us aggregated figures about the app, such as how many devices use it, from people who chose to share analytics with app developers in their iPhone settings. This comes from Apple. The app contains no code for it, and we cannot tell who you are from these figures.</p>
+<h2>Contacting support</h2>
+<p>If you email us, we receive your email address and what you write, and we use them only to reply and to fix problems.</p>
+<h2>Deleting your data</h2>
+<ul><li>Delete account, in Settings, deletes your account on our server (every row we hold for you, and your usage and subscription records), revokes your Sign in with Apple link to CrystalLens, and erases your collection, grids and scan history from your iCloud. The confirmation screen says so before you agree. It cannot be undone, and it does not cancel a subscription: cancel that in your Apple Account settings (see the Support page).</li><li>Sign out does not erase anything.</li><li>Deleting a single crystal, grid or scan inside the app removes it from the app at once, and it is purged for good from your iCloud data within about 30 days.</li><li>Deleting the CrystalLens app from your iPhone does not delete your iCloud data or your account, so that you can get them back when you reinstall. Use Delete account first if you want everything gone.</li><li>A copy can also remain in an iPhone or iCloud backup that you control until that backup is replaced or removed.</li></ul>
+<h2>Children</h2>
+<p>CrystalLens is not directed at children under 13, and we do not knowingly collect information from anyone under 13.</p>
+<h2>Changes</h2>
+<p>If the app's data practices change, we will update this page and its date before the change ships.</p>
+<h2>Contact</h2>
+<p>Terror LLC support@terror-apps.com</p>
 </div>
