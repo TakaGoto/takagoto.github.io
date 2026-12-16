@@ -78,6 +78,7 @@ layout: home
         <span class="building-card-name">{{ app.name }}</span>
         <span class="badge badge-building">Building</span>
         <p class="building-card-tagline">{{ app.tagline }}</p>
+        {% if app.status_note %}<p class="building-card-note">{{ app.status_note }}</p>{% endif %}
       </div>
     </a>
     {% endif %}
@@ -92,6 +93,7 @@ layout: home
         <span class="building-card-name">{{ app.name }}</span>
         <span class="badge badge-improving">Improving</span>
         <p class="building-card-tagline">{{ app.tagline }}</p>
+        {% if app.status_note %}<p class="building-card-note">{{ app.status_note }}</p>{% endif %}
       </div>
     </a>
     {% endif %}

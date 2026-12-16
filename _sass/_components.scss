@@ -37,6 +37,11 @@
   background: rgba(120, 113, 108, 0.12);
 }
 
+.badge-paused {
+  color: var(--color-status-planned);
+  background: rgba(120, 113, 108, 0.12);
+}
+
 // Pulse animation for building badge
 .badge-building::before {
   content: '';

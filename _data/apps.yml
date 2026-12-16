@@ -1,5 +1,6 @@
 - name: Lightsby
   slug: lightsby
+  status_note: "1.0 released Dec 14"
   tagline: "A bedtime reminder that lights a house on your street each night you get to bed on time."
   status: live
   accent: "#7F4600"
@@ -14,6 +15,7 @@
 
 - name: Kneelbloom
   slug: kneelbloom
+  status_note: "1.0.1 released Dec 14"
   tagline: "Daily prayer and Bible reading that grows a garden, alone or with your small group."
   status: live
   accent: "#33652A"
@@ -28,6 +30,7 @@
 
 - name: Mopsmash
   slug: mopsmash
+  status_note: "1.0.2 released Dec 14, with iPhone Duo support"
   tagline: "Every chore is a boss. Run a short cleaning sprint, deal damage, win the room back."
   status: live
   accent: "#B8124D"
@@ -42,6 +45,7 @@
 
 - name: Divebell
   slug: divebell
+  status_note: "1.0.3 in App Review"
   tagline: "A focus timer where your submersible sinks a meter deeper for every minute you stay."
   status: live
   accent: "#9D3F29"
@@ -56,6 +60,7 @@
 
 - name: Tablepop
   slug: tablepop
+  status_note: "1.0 in App Review"
   tagline: "Ranked 1v1 open play at your local card shop. Queue, get a table, earn points for the shop's prizes."
   status: building
   accent: "#FF5A1F"
@@ -70,6 +75,7 @@
 
 - name: Michimap
   slug: michimap
+  status_note: "1.1 beta on TestFlight"
   tagline: "Plan a Japan trip together, know the day Shinkansen seats go on sale, and show a taxi driver your next stop in Japanese."
   status: building
   accent: "#C05300"
@@ -83,6 +89,7 @@
 
 - name: Market Baker
   slug: marketbaker
+  status_note: "Demo approved; new icon in progress"
   tagline: "Tells a farmers-market baker what to bake for Saturday and how much they'll likely make."
   status: building
   accent: "#2D4A85"
@@ -96,6 +103,7 @@
 
 - name: Murder Board
   slug: murder-board
+  status_note: "Second test build out"
   tagline: "A new, fair murder every day. Question the suspects in your own words and name the killer."
   status: building
   accent: "#A61B1B"
@@ -109,6 +117,7 @@
 
 - name: Ace
   slug: ace
+  status_note: "Native SwiftUI rebuild (2.0) nearly ready"
   tagline: "AI-powered card pre-grading. Snap a photo, get an instant condition breakdown."
   status: live
   accent: "#ff6a00"
@@ -151,6 +160,7 @@
 
 - name: Loki
   slug: loki
+  status_note: "1.2.0 on the App Store"
   tagline: "TCG finance and match tracker. Log trades, track wins, analyze your game."
   status: improving
   accent: "#14b8a6"
@@ -193,6 +203,7 @@
 
 - name: WickLog
   slug: wicklog
+  status_note: "1.2.0 released Dec 14"
   tagline: "Candle maker's tracker. Batches, burn tests, recipes, and curing times."
   status: improving
   accent: "#f5a623"
@@ -256,6 +267,7 @@
 
 - name: CrystalLens
   slug: crystallens
+  status_note: "Native rebuild in App Review"
   tagline: "Photograph a stone and CrystalLens names it, with its mineral facts and traditional meanings."
   status: building
   accent: "#8B5CF6"
@@ -283,8 +295,9 @@
 
 - name: CardHive
   slug: cardhive
+  status_note: "Private preview since August"
   tagline: "Buy, sell, and trade cards with local collectors. Meet up at game stores, skip the shipping."
-  status: building
+  status: paused
   accent: "#F59E0B"
   category: trading-cards
   icon: /cardhive/icon.svg
