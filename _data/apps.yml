@@ -1,3 +1,112 @@
+- name: Lightsby
+  slug: lightsby
+  tagline: "A bedtime reminder that lights a house on your street each night you get to bed on time."
+  status: live
+  accent: "#7F4600"
+  category: health
+  app_store_url: "https://apps.apple.com/us/app/lightsby-bedtime-reminder/id6846332781"
+  icon: /lightsby/icon.png
+  features:
+    - Separate bedtimes for weeknights and weekends
+    - Seven nights make a street; good weeks earn a landmark
+    - A late night closes the shutters, nothing is taken away
+    - No account, Apple Health optional
+
+- name: Kneelbloom
+  slug: kneelbloom
+  tagline: "Daily prayer and Bible reading that grows a garden, alone or with your small group."
+  status: live
+  accent: "#33652A"
+  category: faith
+  app_store_url: "https://apps.apple.com/us/app/kneelbloom/id6845112108"
+  icon: /kneelbloom/icon.png
+  features:
+    - A three-minute daily prayer with one passage of scripture
+    - One prayer adds one plant, and the garden never wilts
+    - Small groups share prayer requests with an invite code
+    - Advent and Lent plants
+
+- name: Mopsmash
+  slug: mopsmash
+  tagline: "Every chore is a boss. Run a short cleaning sprint, deal damage, win the room back."
+  status: live
+  accent: "#B8124D"
+  category: home
+  app_store_url: "https://apps.apple.com/us/app/mopsmash/id6844599413"
+  icon: /mopsmash/icon.png
+  features:
+    - 5, 10 or 20 minute sprints with a Lock Screen timer
+    - Bosses grow while a chore waits; nothing is ever overdue
+    - Share a household with a partner or roommates
+    - Free to play alone, no account
+
+- name: Divebell
+  slug: divebell
+  tagline: "A focus timer where your submersible sinks a meter deeper for every minute you stay."
+  status: live
+  accent: "#9D3F29"
+  category: productivity
+  app_store_url: "https://apps.apple.com/us/app/divebell-focus-timer/id6844203323"
+  icon: /divebell/icon.png
+  features:
+    - Count up, or down from 25, 50, 90 minutes or your own length
+    - Leave the app and the dive pauses
+    - Live Activity on the Lock Screen and Dynamic Island
+    - Focus log by day, week, month and year, synced with iCloud
+
+- name: Tablepop
+  slug: tablepop
+  tagline: "Ranked 1v1 open play at your local card shop. Queue, get a table, earn points for the shop's prizes."
+  status: building
+  accent: "#FF5A1F"
+  category: trading-cards
+  web_url: "https://tablepop.app"
+  icon: /tablepop/icon.png
+  features:
+    - Queue on your phone and get sent to a table
+    - Wins earn points at that shop
+    - Redeem points for packs, sleeves and store credit
+    - A ladder for every shop
+
+- name: Michimap
+  slug: michimap
+  tagline: "Plan a Japan trip together, know the day Shinkansen seats go on sale, and show a taxi driver your next stop in Japanese."
+  status: building
+  accent: "#C05300"
+  category: travel
+  icon: /michimap/icon.png
+  features:
+    - The day each Shinkansen seat and timed ticket opens, with reminders
+    - Show this: a stop's Japanese name and address, full screen
+    - Each day laid out as a route
+    - Plan with the people you travel with
+
+- name: Market Baker
+  slug: marketbaker
+  tagline: "Tells a farmers-market baker what to bake for Saturday and how much they'll likely make."
+  status: building
+  accent: "#2D4A85"
+  category: food
+  icon: /marketbaker/icon.png
+  features:
+    - A bake plan from your own sales, costs, hours and oven
+    - One tap per sale at the booth, works with no signal
+    - Close the market in under a minute
+    - Profit per product, per market and per hour
+
+- name: Murder Board
+  slug: murder-board
+  tagline: "A new, fair murder every day. Question the suspects in your own words and name the killer."
+  status: building
+  accent: "#A61B1B"
+  category: games
+  icon: /murder-board/icon.png
+  features:
+    - One hand-checked daily case
+    - Question suspects in your own words
+    - Name the killer, the motive and the proof
+    - Streaks, ranks and a share card
+
 - name: Ace
   slug: ace
   tagline: "AI-powered card pre-grading. Snap a photo, get an instant condition breakdown."
@@ -147,16 +256,16 @@
 
 - name: CrystalLens
   slug: crystallens
-  tagline: "Identify crystals and minerals with AI. Snap a photo, get instant identification."
+  tagline: "Photograph a stone and CrystalLens names it, with its mineral facts and traditional meanings."
   status: building
   accent: "#8B5CF6"
   category: education
   icon: /crystallens/icon.png
   features:
-    - AI-powered crystal and mineral identification
-    - Detailed mineral properties and metaphysical attributes
-    - Collection management and tracking
-    - Apple Sign In for cloud sync
+    - Scan a stone from up to six photos
+    - Over 200 crystals, mineral side and traditional side
+    - A collection with notes, photos and where you found it
+    - Crystal grids and a Crystal of the Day widget
 
 - name: Plantwise
   slug: plantwise
