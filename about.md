@@ -22,7 +22,7 @@ Claude Code
 
 ## The Projects
 
-There are currently 9 live projects — iOS apps, web platforms, and tools — spanning everything from habit trackers to trading card management. Each one started as a weekend idea and shipped as a real product.
+There are currently {{ site.data.apps | where: "status", "live" | size }} live projects — iOS apps, web platforms, and tools — spanning everything from habit trackers to trading card management. Each one started as a weekend idea and shipped as a real product.
 
 [See them all in the Lab](/lab/).
 

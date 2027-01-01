@@ -8,6 +8,7 @@ permalink: /lab/
 {% assign improving_apps = site.data.apps | where: "status", "improving" %}
 {% assign building_apps = site.data.apps | where: "status", "building" %}
 {% assign planned_apps = site.data.apps | where: "status", "planned" %}
+{% assign paused_apps = site.data.apps | where: "status", "paused" %}
 
 <section class="lab-hero">
   <div class="lab-hero-inner">
@@ -19,18 +20,22 @@ permalink: /lab/
         <span class="lab-stat-number mono">{{ live_apps.size }}</span>
         <span class="lab-stat-label mono">LIVE</span>
       </div>
+      {% if improving_apps.size > 0 %}
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ improving_apps.size }}</span>
         <span class="lab-stat-label mono">IMPROVING</span>
       </div>
+      {% endif %}
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ building_apps.size }}</span>
         <span class="lab-stat-label mono">BUILDING</span>
       </div>
+      {% if planned_apps.size > 0 %}
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ planned_apps.size }}</span>
         <span class="lab-stat-label mono">PLANNED</span>
       </div>
+      {% endif %}
     </div>
   </div>
 </section>
@@ -44,6 +49,7 @@ permalink: /lab/
         {% include app-card.html app=app %}
       {% endfor %}
     </div>
+    <p class="lab-stickers">I also make <a href="https://apps.apple.com/us/developer/terror-llc/id1350269675">iMessage sticker packs</a>.</p>
   </div>
 </section>
 {% endif %}
@@ -80,6 +86,19 @@ permalink: /lab/
     <h2 class="section-label">Planned</h2>
     <div class="app-grid">
       {% for app in planned_apps %}
+        {% include app-card.html app=app %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if paused_apps.size > 0 %}
+<section class="lab-section">
+  <div class="lab-section-inner">
+    <h2 class="section-label">On Hold</h2>
+    <div class="app-grid">
+      {% for app in paused_apps %}
         {% include app-card.html app=app %}
       {% endfor %}
     </div>
