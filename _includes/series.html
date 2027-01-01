@@ -1,0 +1,10 @@
+{%- if page.series -%}
+{%- assign parts = site.posts | where: "series", page.series | sort: "date" -%}
+<nav class="post-series" aria-labelledby="series-heading">
+  <h3 class="related-posts-heading" id="series-heading">In this series</h3>
+  <ol>
+    {% for part in parts %}<li>{% if part.url == page.url %}<span aria-current="page">{{ part.title }}</span>{% else %}<a href="{{ part.url | relative_url }}">{{ part.title }}</a>{% endif %}</li>
+    {% endfor %}
+  </ol>
+</nav>
+{%- endif -%}
