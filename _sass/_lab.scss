@@ -78,19 +78,15 @@
 
 // --- App card ---
 
-a.app-card {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-}
-
 .app-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
   background: var(--color-bg-raised);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: var(--space-5);
   transition: border-color var(--transition), transform var(--transition);
-  cursor: pointer;
 
   &:hover {
     border-color: var(--app-accent, var(--color-text-muted));
@@ -139,10 +135,34 @@ a.app-card {
   margin: calc(-1 * var(--space-2)) 0 var(--space-3);
 }
 
-.lab-updated {
-  font-size: var(--text-xs);
-  color: var(--color-text-muted);
-  margin-top: var(--space-2);
+.app-card-name a {
+  color: inherit;
+
+  // the whole card opens the app page
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+}
+
+.app-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 34px;
+  margin-top: auto;
+
+  .store-link {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.lab-stickers {
+  margin-top: var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
 }
 
 .app-card-link {
@@ -150,6 +170,8 @@ a.app-card {
   font-size: var(--text-xs);
   font-weight: 600;
   color: var(--app-accent, var(--color-primary));
+  // some app colours are too dark or too light for the page on their own
+  color: color-mix(in srgb, var(--app-accent, var(--color-primary)) 55%, var(--color-text));
 
   &:hover {
     text-decoration: underline;

@@ -1,0 +1,8 @@
+<nav class="app-icons" aria-labelledby="app-icons-heading">
+  <h3 class="related-posts-heading" id="app-icons-heading">Apps I've built</h3>
+  <ul class="app-icons-grid">
+    {% for app in site.data.apps %}{% if app.app_store_url or app.play_store_url %}
+    <li><a href="/{{ app.slug }}/"><img src="{{ app.icon }}" alt="" width="56" height="56" loading="lazy"><span>{{ app.name }}</span></a></li>
+    {% endif %}{% endfor %}
+  </ul>
+</nav>

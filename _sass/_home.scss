@@ -172,17 +172,9 @@ a.building-card {
 
 .building-card-tagline {
   font-size: var(--text-xs);
-  color: var(--color-text-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.building-card-note {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  line-height: 1.4;
   color: var(--color-text-secondary);
-  margin-top: 2px;
+  margin: var(--space-1) 0 0;
 }
 
 // --- Featured Project ---
@@ -437,5 +429,17 @@ a.featured-card {
     &:hover {
       color: var(--color-primary);
     }
+  }
+}
+
+// --- Apps ---
+
+.home-apps {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6) var(--space-16);
+
+  .section-label {
+    margin-bottom: var(--space-2);
   }
 }

@@ -15,24 +15,27 @@ permalink: /lab/
     <p class="section-label">Lab</p>
     <h1 class="lab-title">Things I'm building</h1>
     <p class="lab-subtitle">iOS apps, web platforms, and tools — built with Expo, SwiftUI, and Next.js. All shipped by one person.</p>
-    <p class="lab-updated mono">Status updated December 16, 2026</p>
     <div class="lab-stats">
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ live_apps.size }}</span>
         <span class="lab-stat-label mono">LIVE</span>
       </div>
+      {% if improving_apps.size > 0 %}
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ improving_apps.size }}</span>
         <span class="lab-stat-label mono">IMPROVING</span>
       </div>
+      {% endif %}
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ building_apps.size }}</span>
         <span class="lab-stat-label mono">BUILDING</span>
       </div>
+      {% if planned_apps.size > 0 %}
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ planned_apps.size }}</span>
         <span class="lab-stat-label mono">PLANNED</span>
       </div>
+      {% endif %}
     </div>
   </div>
 </section>
@@ -46,6 +49,7 @@ permalink: /lab/
         {% include app-card.html app=app %}
       {% endfor %}
     </div>
+    <p class="lab-stickers">I also make <a href="https://apps.apple.com/us/developer/terror-llc/id1350269675">iMessage sticker packs</a>.</p>
   </div>
 </section>
 {% endif %}

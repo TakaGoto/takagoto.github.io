@@ -130,3 +130,124 @@
 .mono {
   font-family: var(--font-mono);
 }
+
+// --- App shelf: store buttons and icon rows ---
+
+.store-link {
+  flex-shrink: 0;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-primary);
+  background: var(--color-primary-dim);
+  padding: 0.6em 1.1em;
+  border-radius: 999px;
+  transition: background var(--transition), color var(--transition);
+
+  &:hover {
+    background: var(--color-primary);
+    color: var(--color-bg);
+  }
+}
+
+.app-shelf {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-10);
+
+  @media (max-width: 768px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.shelf-app {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border);
+
+  .store-link {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.shelf-app-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+  flex-shrink: 0;
+}
+
+.shelf-app-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.shelf-app-name {
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0;
+
+  a {
+    color: var(--color-text);
+
+    &:hover {
+      color: var(--color-primary);
+    }
+
+    // the whole row opens the app page
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+    }
+  }
+}
+
+.shelf-app-tagline {
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+  text-wrap: pretty;
+  margin: 0;
+}
+
+.app-icons {
+  margin-top: var(--space-12);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-border);
+}
+
+.app-icons-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: var(--space-5) var(--space-2);
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-xs);
+    line-height: 1.2;
+    text-align: center;
+    color: var(--color-text-secondary);
+
+    &:hover {
+      color: var(--color-primary);
+    }
+  }
+
+  img {
+    width: 56px;
+    height: 56px;
+    border-radius: 13px;
+  }
+}

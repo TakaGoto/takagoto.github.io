@@ -12,8 +12,8 @@ layout: home
       <div class="home-stats">
         <span class="home-stat">{{ live_count }} LIVE</span>
         <span class="home-stat-sep">/</span>
-        <span class="home-stat">{{ improving_count }} IMPROVING</span>
-        <span class="home-stat-sep">/</span>
+        {% if improving_count > 0 %}<span class="home-stat">{{ improving_count }} IMPROVING</span>
+        <span class="home-stat-sep">/</span>{% endif %}
         <span class="home-stat">{{ building_count }} BUILDING</span>
         <span class="home-stat-sep">/</span>
         <span class="home-stat">{{ site.data.guides.size }} GUIDES</span>
@@ -43,26 +43,9 @@ layout: home
   </div>
 </section>
 
-<section class="home-featured">
-  <h2 class="section-label">Featured Project</h2>
-  <a href="/ragacademy/" class="featured-card">
-    <div class="featured-card-icon">
-      <img src="/ragacademy/icon.svg" alt="RAG Academy icon" loading="lazy" />
-    </div>
-    <div class="featured-card-content">
-      <div class="featured-card-header">
-        <h3 class="featured-card-name">RAG Academy</h3>
-        <span class="badge badge-live">Live</span>
-        <span class="featured-card-oss">Open Source</span>
-      </div>
-      <p class="featured-card-description">An open source, AI-guided course that teaches you Retrieval-Augmented Generation by having you actually build it. No vendor lock-in, no outdated tutorials.</p>
-      <div class="featured-card-links">
-        <span class="featured-card-link">View Project</span>
-        <span class="featured-card-link-sep">/</span>
-        <span class="featured-card-link" onclick="event.preventDefault(); window.open('https://github.com/TakaGoto/rag-learning-academy', '_blank');">GitHub</span>
-      </div>
-    </div>
-  </a>
+<section class="home-apps">
+  <h2 class="section-label">Apps</h2>
+  {% include app-shelf.html %}
 </section>
 
 <section class="home-building">
@@ -76,9 +59,8 @@ layout: home
       </div>
       <div class="building-card-info">
         <span class="building-card-name">{{ app.name }}</span>
-        <span class="badge badge-building">Building</span>
+        <span class="badge badge-building">{{ app.status_note | default: "Building" }}</span>
         <p class="building-card-tagline">{{ app.tagline }}</p>
-        {% if app.status_note %}<p class="building-card-note">{{ app.status_note }}</p>{% endif %}
       </div>
     </a>
     {% endif %}
@@ -93,7 +75,6 @@ layout: home
         <span class="building-card-name">{{ app.name }}</span>
         <span class="badge badge-improving">Improving</span>
         <p class="building-card-tagline">{{ app.tagline }}</p>
-        {% if app.status_note %}<p class="building-card-note">{{ app.status_note }}</p>{% endif %}
       </div>
     </a>
     {% endif %}
@@ -114,6 +95,28 @@ layout: home
       {% endfor %}
     {% endif %}
   </div>
+</section>
+
+<section class="home-featured">
+  <h2 class="section-label">Featured Project</h2>
+  <a href="/ragacademy/" class="featured-card">
+    <div class="featured-card-icon">
+      <img src="/ragacademy/icon.svg" alt="RAG Academy icon" loading="lazy" />
+    </div>
+    <div class="featured-card-content">
+      <div class="featured-card-header">
+        <h3 class="featured-card-name">RAG Academy</h3>
+        <span class="badge badge-live">Live</span>
+        <span class="featured-card-oss">Open Source</span>
+      </div>
+      <p class="featured-card-description">An open source, AI-guided course that teaches you Retrieval-Augmented Generation by having you actually build it. No vendor lock-in, no outdated tutorials.</p>
+      <div class="featured-card-links">
+        <span class="featured-card-link">View Project</span>
+        <span class="featured-card-link-sep">/</span>
+        <span class="featured-card-link" onclick="event.preventDefault(); window.open('https://github.com/TakaGoto/rag-learning-academy', '_blank');">GitHub</span>
+      </div>
+    </div>
+  </a>
 </section>
 
 <section class="home-two-col">
