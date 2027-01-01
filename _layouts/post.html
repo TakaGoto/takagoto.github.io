@@ -71,6 +71,8 @@ layout: default
     {{ content }}
   </div>
 
+  {% include series.html %}
+
   <div class="author-bio">
     <div class="author-info">
       <div class="author-name">{{ page.author | default: "Taka Goto" }}</div>
@@ -84,6 +86,7 @@ layout: default
     {% assign related_posts = "" | split: "" %}
     {% for post in site.posts %}
       {% if post.url == page.url %}{% continue %}{% endif %}
+      {% if page.series and post.series == page.series %}{% continue %}{% endif %}
       {% assign shared = 0 %}
       {% for tag in page.tags %}
         {% if post.tags contains tag %}
