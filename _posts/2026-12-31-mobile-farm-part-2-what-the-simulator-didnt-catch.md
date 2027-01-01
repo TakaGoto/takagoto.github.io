@@ -9,42 +9,42 @@ tags: [ai, claude-code, ios, app-store, testing, harness]
 description: "Every test passed and every screen looked right in the simulator. Then I put the app on my phone and found problems in minutes."
 ---
 
-[Divebell](/divebell/) was the first app from my mobile farm that I actually wanted to release. Every test passed, and every screen looked right in the simulator. Then I put it on my phone through TestFlight and started finding problems within minutes.
+[Divebell](/divebell/) was the first app from my mobile farm that I wanted to release. All the tests passed, and every screen looked right in the simulator. Then I put it on my phone through TestFlight, and I was finding problems within minutes.
 
-## There was no music
+## I couldn't hear the music
 
-My phone was on silent, and the app respected that. Technically that's correct. But TikTok plays sound when my phone is on silent, so I expected the same from music I had picked myself.
+My phone was on silent, and the app was respecting that. I guess that's technically correct, but other apps like TikTok still play sound as long as the volume is up, so I expected the music to play too.
 
-The spec said to follow the silent switch. The code matched the spec, and a reviewer confirmed that it matched. Nobody asked if the spec was right. The simulator doesn't have a silent switch either, so nothing looked wrong.
+The app did exactly what the spec said. A reviewer agent even confirmed it, because it was only comparing the code to the spec. The simulator doesn't have a silent switch either.
 
 ## The water was black
 
-Divebell has a small submersible going down a reef. On my phone, the open water around the rocks showed up as black rectangles. It was a division by zero in the code that draws the reef wall. The simulator let it slide, and my iPhone didn't.
+In Divebell you're in a small submersible going down a reef. On my phone, the open water showed up as black rectangles. It turned out the code that draws the reef was dividing by zero. For some reason the simulator still drew it correctly, so all 47 screens looked fine.
 
-The fish were also jerking up and down once a second. The checks only looked at a frame or two at a time, so none of them ever saw the fish move.
+I also noticed the fish were jerking up and down about once a second. The tests only looked at a frame or two at a time, so they never saw the fish actually move.
 
 ## The name was taken
 
-The harness had searched the App Store and the trademarks, and it said the name was clear. So it made the icon, the legal pages and the store listing. When it finally went to create the app with Apple, Apple said the name was already being used.
+The harness searched the App Store and the trademarks and said the name was clear. It went ahead and made the icon, the legal pages and the store listing with that name. Then when it was time to create the app with Apple, the name was already being used.
 
-Somebody can hold a name without releasing anything, and you can't see that from a search. That's why it's called "Divebell: Focus Timer" in the store. Now the harness tries to reserve the name at the start, before anything gets built around it.
+It looks like someone can hold a name without releasing anything, and you can't see that from a search. In the store it's called "Divebell: Focus Timer" because of that. The harness now tries to reserve the name at the beginning instead of the end.
 
-## It passed against a fake Apple
+## It was tested against a fake Apple
 
-The harness has its own tool for App Store Connect, and its tests ran against a fake version of Apple's API. All 100 of them passed. In the first hour with the real one, it got five things wrong.
+The harness has its own tool that talks to App Store Connect. It was tested against a fake version of Apple's API. All 100 tests passed, but in the first hour with the real one it got five things wrong.
 
-The tests only proved that the tool agreed with its own guess of how Apple works. Now the first real call happens early, and every surprise gets added to the fake.
+The fake was only a guess of how Apple works, so the tests were kind of just agreeing with that guess. These days the harness tries the real thing early. Whenever Apple does something different, the fake gets updated.
 
-## Paying got you nothing
+## You could pay and get nothing
 
-This is the one that worried me the most. The paid version comes with more places to explore. The way it was first built, you could pay and still see three locked tiles until you had focused for about 23 hours.
+The paid version gives you more places to explore. The way it was first built, you could pay for it and still see three locked tiles until you had focused for about 23 hours.
 
-Two review agents caught it before the release. Now a reviewer goes through every purchase from a fresh install and asks what's different on the screen one minute after paying.
+Two of the review agents caught that before the release. There's a step for it now that goes through every purchase as a new user and makes sure you get something within a minute of paying.
 
-## My phone comes first now
+## I want the demo on my phone
 
-After Divebell, demos started going straight to my phone. One of the next ones crashed within minutes, just from switching between days. My iPhone was on a newer iOS than the simulator, so none of the checks on my Mac could have caught it. I'd rather find that in the demo than after the release.
+After that I wanted to test every demo on my physical phone instead of a simulator. One of the next apps crashed within minutes, and I was only navigating between dates. My phone was on a newer version of iOS than the simulator, so the checks on my Mac couldn't have caught it.
 
 Divebell went live on December 8, and three more apps were out by December 14.
 
-By then the harness had a lot of AI checking other AI, and I started wondering which of those checks were any good. That's Part 3.
+By then there was a lot of AI in the harness checking other AI. Part 3 is about whether those checks are any good.
