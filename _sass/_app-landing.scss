@@ -52,6 +52,18 @@
   margin-bottom: 48px;
 }
 
+// A second store sits close under the first.
+.app-landing .app-store-btn:has(+ .app-store-second) {
+  margin-bottom: 14px;
+}
+
+.app-landing .app-store-second {
+  display: flex;
+  justify-content: center;
+  width: fit-content;
+  margin-inline: auto;
+}
+
 .app-landing-shots {
   display: flex;
   justify-content: center;
