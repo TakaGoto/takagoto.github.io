@@ -8,12 +8,14 @@ permalink: /lab/
 {% assign improving_apps = site.data.apps | where: "status", "improving" %}
 {% assign building_apps = site.data.apps | where: "status", "building" %}
 {% assign planned_apps = site.data.apps | where: "status", "planned" %}
+{% assign paused_apps = site.data.apps | where: "status", "paused" %}
 
 <section class="lab-hero">
   <div class="lab-hero-inner">
     <p class="section-label">Lab</p>
     <h1 class="lab-title">Things I'm building</h1>
     <p class="lab-subtitle">iOS apps, web platforms, and tools — built with Expo, SwiftUI, and Next.js. All shipped by one person.</p>
+    <p class="lab-updated mono">Status updated December 16, 2026</p>
     <div class="lab-stats">
       <div class="lab-stat">
         <span class="lab-stat-number mono">{{ live_apps.size }}</span>
@@ -80,6 +82,19 @@ permalink: /lab/
     <h2 class="section-label">Planned</h2>
     <div class="app-grid">
       {% for app in planned_apps %}
+        {% include app-card.html app=app %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if paused_apps.size > 0 %}
+<section class="lab-section">
+  <div class="lab-section-inner">
+    <h2 class="section-label">On Hold</h2>
+    <div class="app-grid">
+      {% for app in paused_apps %}
         {% include app-card.html app=app %}
       {% endfor %}
     </div>

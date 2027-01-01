@@ -12,12 +12,15 @@
         <span class="badge badge-building">BUILDING</span>
       {% elsif app.status == 'improving' %}
         <span class="badge badge-improving">IMPROVING</span>
+      {% elsif app.status == 'paused' %}
+        <span class="badge badge-paused">ON HOLD</span>
       {% else %}
         <span class="badge badge-planned">PLANNED</span>
       {% endif %}
     </div>
   </div>
   <p class="app-card-tagline">{{ app.tagline }}</p>
+  {% if app.status_note %}<p class="app-card-note">{{ app.status_note }}</p>{% endif %}
   <span class="app-card-link">
     View Details &rarr;
   </span>

@@ -132,6 +132,19 @@ a.app-card {
   margin-bottom: var(--space-3);
 }
 
+.app-card-note {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin: calc(-1 * var(--space-2)) 0 var(--space-3);
+}
+
+.lab-updated {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--space-2);
+}
+
 .app-card-link {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
