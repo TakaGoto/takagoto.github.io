@@ -6,6 +6,8 @@ categories: [development, ai, tools]
 tags: [xcode, claude, ai-coding, react-native, swift]
 author: Taka Goto
 description: "First impressions of Claude's Xcode integration — great for pure Swift projects, but limited for cross-platform and monorepo workflows."
+image: /assets/img/og/claude-in-xcode-a-developers-first-impressions.jpg
+redirect_from: /development/ai/tools/2026/02/05/claude-in-xcode-a-developers-first-impressions.html
 ---
 
 Today I spent some time exploring Anthropic's Claude integration directly inside Xcode. After writing about the [pain points of developing mobile apps with AI](/blog/what-ai-wont-tell-you-about-building-a-mobile-app-with-it/), I was hoping a tighter IDE integration would solve a lot of those issues. The idea is compelling: an AI coding assistant that lives in your IDE, understands your codebase, and helps you write and debug code without context-switching. Here's where it shines and where it falls short.

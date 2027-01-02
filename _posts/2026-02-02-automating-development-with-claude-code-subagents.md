@@ -6,6 +6,8 @@ categories: [automation, ai, development]
 tags: [claude-code, agents, github-actions, workflow]
 author: Taka Goto
 description: "How I built six apps with Claude Code and evolved from conversational coding to a fully automated development pipeline with sub-agents."
+image: /assets/img/og/automating-development-with-claude-code-subagents.jpg
+redirect_from: /automation/ai/development/2026/02/02/automating-development-with-claude-code-subagents.html
 ---
 
 Over the past several months, I've been experimenting with Claude Code as my primary development tool. What started as simple conversational coding has evolved into a fully automated development pipeline. Here's what I've learned.

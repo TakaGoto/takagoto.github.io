@@ -2,6 +2,7 @@
 layout: page
 title: "Loki — TCG Finance & Match Tracker"
 permalink: /projects/loki/
+description: "How I built Loki, an iOS app for One Piece TCG players to log matches, track card spending and see how their decks perform."
 ---
 
 Loki is an iOS app for One Piece TCG players who want to track matches, manage trade expenses, and see how their decks actually perform over time. It started as a personal tool for logging locals and evolved into a full-featured companion app.

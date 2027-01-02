@@ -2,6 +2,8 @@
 layout: page
 title: "Panku Records — One Piece TCG Tools"
 permalink: /projects/pankurecords/
+seo_title: "How I Built Panku Records, Free One Piece TCG Tools"
+description: "How I built Panku Records, a website with free card search, price tracking, deck discovery and events for One Piece TCG players."
 ---
 
 Panku Records is a web platform with five free AI-powered tools for One Piece TCG players. It covers card search, price tracking, deck discovery, and event browsing — all under one roof.

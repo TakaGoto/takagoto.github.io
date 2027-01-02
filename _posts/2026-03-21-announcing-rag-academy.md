@@ -1,11 +1,13 @@
 ---
 layout: post
 title: "Announcing RAG Academy, My Open Source Project"
+seo_title: "RAG Academy: A Free, Open Source RAG Course"
 date: 2026-03-21
 author: Taka Goto
 categories: [ai, open-source, learning]
 tags: [rag, ai, open-source, education, learning]
 description: "I'm building RAG Academy, an open source, interactive way to learn RAG by actually building it. Here's why."
+image: /assets/img/og/announcing-rag-academy.jpg
 ---
 
 I've been thinking a lot about how we learn with AI. Not *from* AI, but *with* it.

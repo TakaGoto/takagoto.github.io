@@ -1,0 +1,21 @@
+---
+layout: null
+# Replaces the jekyll-sitemap plugin's list, which put 100 legal pages in front of the posts.
+# These stay online but are left out: legal and support pages, single tag pages, retired apps.
+# Any other page can opt out with `sitemap: false` in its front matter.
+skip: "-privacy/ -terms/ -support/ -privacy. -terms. -support. /privacy-policy /terms /eula /delete-account /404"
+---
+{%- assign skip = page.skip | split: " " -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for post in site.posts %}{% if post.sitemap != false %}
+<url><loc>{{ post.url | absolute_url | xml_escape }}</loc><lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod></url>
+{%- endif %}{% endfor %}
+{%- for p in site.html_pages %}
+{%- assign keep = true %}
+{%- if p.sitemap == false or p.layout == "tag" %}{% assign keep = false %}{% endif %}
+{%- for s in skip %}{% if p.url contains s %}{% assign keep = false %}{% endif %}{% endfor %}
+{%- if keep %}
+<url><loc>{{ p.url | absolute_url | xml_escape }}</loc></url>
+{%- endif %}{% endfor %}
+</urlset>

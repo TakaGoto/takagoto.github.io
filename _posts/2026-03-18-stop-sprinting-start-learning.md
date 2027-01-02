@@ -1,11 +1,13 @@
 ---
 layout: post
 title: "Stop Sprinting. Start Learning."
+seo_title: "Using AI to Learn, Not Just to Write Code Faster"
 date: 2026-03-18
 author: Taka Goto
 categories: [tech, ai, software-development]
 tags: [ai, developer-growth, learning, coding]
 description: "Everyone's racing to get AI to write more code, faster. But we're treating AI like a production line when it could be a mentor."
+image: /assets/img/og/stop-sprinting-start-learning.jpg
 ---
 
 Everyone's racing to get AI to write more code, faster. Ship features. Close tickets. Hit deadlines.

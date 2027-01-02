@@ -6,6 +6,7 @@ author: Taka Goto
 categories: [tech, ai, software-development]
 tags: [ai, frameworks, frontend, developer-tools]
 description: "AI is best at what's popular. That might be enough to stop the next React from ever happening."
+image: /assets/img/og/is-ai-killing-framework-innovation.jpg
 ---
 
 Every few years, a new frontend framework used to shake things up. jQuery simplified the DOM. Angular introduced two-way data binding. React reinvented UI with components and a virtual DOM.

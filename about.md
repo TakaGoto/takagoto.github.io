@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+description: "I'm Taka Goto. I build iOS apps, web platforms and tools solo, and write about what works, what breaks and what I'd do differently next time."
 ---
 
 I'm Taka Goto. I build apps and write about the craft.
