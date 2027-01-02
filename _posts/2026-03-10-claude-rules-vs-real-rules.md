@@ -1,11 +1,13 @@
 ---
 layout: post
 title: "CLAUDE.md Rules vs Real Guardrails"
+seo_title: "CLAUDE.md Rules Not Followed? Use Hooks and CI"
 date: 2026-03-10
 categories: [ai, dev-workflow]
 tags: [ai, claude-code, workflow, developer-tools]
 author: Taka Goto
 description: "Prompt rules are useful, but hooks, branch protections, and CI are still the real guardrails."
+image: /assets/img/og/claude-rules-vs-real-rules.jpg
 ---
 
 I ran into something recently while working with Claude that reminded me of an important distinction.

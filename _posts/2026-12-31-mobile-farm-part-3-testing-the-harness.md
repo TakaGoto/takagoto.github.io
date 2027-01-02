@@ -1,12 +1,14 @@
 ---
 layout: post
 title: "Mobile Farm Part 3: Testing the Harness Itself"
+seo_title: "AI Evals: Testing the AI Judges in My iOS Harness"
 date: 2026-12-31 12:03:00 +0000
 author: Taka Goto
 series: mobile-farm
 categories: [ai, mobile, development]
 tags: [ai, claude-code, agents, evals, testing, harness]
 description: "My iOS harness is full of AI judges, AI reviewers and pretend users. I tested them too, and some of them were no better than a coin flip."
+image: /assets/img/og/mobile-farm-part-3-testing-the-harness.jpg
 ---
 
 The harness has AI judges, AI reviewers and even pretend users, and all of them cost tokens. I wanted to know if they were actually helping.

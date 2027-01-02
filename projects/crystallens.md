@@ -2,6 +2,7 @@
 layout: page
 title: "CrystalLens — AI Crystal Identification"
 permalink: /projects/crystallens/
+description: "How I'm building CrystalLens, a native SwiftUI app that identifies crystals and minerals from a photo with Claude."
 ---
 
 CrystalLens is a native iOS app that identifies crystals and minerals from photographs using AI. Point your camera at a stone, get back its name, mineral properties, Mohs hardness, metaphysical attributes, and formation details. It also manages your collection so you can catalog everything you find.

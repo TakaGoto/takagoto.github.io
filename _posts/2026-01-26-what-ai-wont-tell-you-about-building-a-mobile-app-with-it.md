@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "What AI Won't Tell You About Building a Mobile App With It"
+seo_title: "Building a React Native App With AI: The Bugs It Missed"
 date: 2026-01-26 12:00:00 -0600
 categories: ai mobile development
 tags: [ai, mobile, react-native, expo]
 author: Taka Goto
 description: "Real debugging stories from building a React Native app with AI — empty blobs, platform quirks, and the problems AI can't see."
+image: /assets/img/og/what-ai-wont-tell-you-about-building-a-mobile-app-with-it.jpg
+redirect_from: /ai/mobile/development/2026/01/26/what-ai-wont-tell-you-about-building-a-mobile-app-with-it.html
 ---
 
 I recently built a mobile app that uses Claude's vision API to pre-grade trading cards. Think PSA or BGS, but instant and on your phone. The tech stack is React Native (Expo), Supabase, and the Anthropic API.

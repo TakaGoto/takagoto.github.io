@@ -1,12 +1,14 @@
 ---
 layout: post
 title: "Mobile Farm Part 1: The Apps I Threw Away"
+seo_title: "Building iOS Apps With Claude Code: 4 Apps That Never Shipped"
 date: 2026-12-31 12:01:00 +0000
 author: Taka Goto
 series: mobile-farm
 categories: [ai, mobile, development]
 tags: [ai, claude-code, ios, app-store, agents, harness]
 description: "The first four apps out of my iOS harness never shipped. Here's what each one taught me, and why my design rules kept backfiring."
+image: /assets/img/og/mobile-farm-part-1-the-apps-i-threw-away.jpg
 ---
 
 I already wrote about [how my mobile farm harness works](/blog/i-built-a-harness-that-releases-ios-apps/). I give it an app idea, and it takes it all the way to the App Store. This series is about how it got there. The first few weeks were rough.

@@ -1,11 +1,13 @@
 ---
 layout: post
 title: "I Built a Harness That Releases iOS Apps"
+seo_title: "How I Build and Release iOS Apps With Claude Code"
 date: 2026-12-23
 author: Taka Goto
 categories: [ai, mobile, development]
 tags: [ai, claude-code, ios, app-store, agents, harness]
 description: "One app idea goes in and a native iOS app comes out, submitted to the App Store. Here's how the harness works and what I had to fix on design, tokens and time."
+image: /assets/img/og/i-built-a-harness-that-releases-ios-apps.jpg
 ---
 
 I gave a talk recently on a harness I've been building. I give it an app idea, and it takes that idea all the way to a submission on the App Store. This is the written version of that talk.

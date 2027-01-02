@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "Reducing App Store Rejection Friction with a Pre-Flight Audit"
+seo_title: "How to Avoid App Store Rejection: A Claude Pre-Flight Audit"
 date: 2026-03-03
 categories: [development, ai, mobile]
 tags: [app-store, claude-code, ios, app-review, automation]
 author: Taka Goto
 description: "How I built a repo-level pre-flight audit to catch App Store rejection issues before submitting — covering IAP, permissions, privacy, and reviewer access."
+image: /assets/img/og/reducing-app-store-rejection-friction.jpg
+redirect_from: /development/ai/mobile/2026/03/03/reducing-app-store-rejection-friction.html
 ---
 
 > **TL;DR**: AI made it fast for me to build small iOS apps — but App Store review became the bottleneck.  

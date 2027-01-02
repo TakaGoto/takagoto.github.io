@@ -1,12 +1,14 @@
 ---
 layout: post
 title: "Mobile Farm Part 2: What the Simulator Didn't Catch"
+seo_title: "Testing iOS Apps on a Real iPhone: What the Simulator Misses"
 date: 2026-12-31 12:02:00 +0000
 author: Taka Goto
 series: mobile-farm
 categories: [ai, mobile, development]
 tags: [ai, claude-code, ios, app-store, testing, harness]
 description: "Every test passed and every screen looked right in the simulator. Then I put the app on my phone and found problems in minutes."
+image: /assets/img/og/mobile-farm-part-2-what-the-simulator-didnt-catch.jpg
 ---
 
 [Divebell](/divebell/) was the first app from my mobile farm that I wanted to release. All the tests passed, and every screen looked right in the simulator. Then I put it on my phone through TestFlight, and I was finding problems within minutes.

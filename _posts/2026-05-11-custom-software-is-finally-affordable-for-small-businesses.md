@@ -6,6 +6,7 @@ author: Taka Goto
 categories: [tech, ai, software-development]
 tags: [ai, small-business, custom-software, ai-development]
 description: "Bespoke software used to be a six-figure decision. AI just turned it into a weekend project — and small businesses are the ones who win."
+image: /assets/img/og/custom-software-is-finally-affordable-for-small-businesses.jpg
 ---
 
 For most of the last twenty years, custom software was a luxury good.

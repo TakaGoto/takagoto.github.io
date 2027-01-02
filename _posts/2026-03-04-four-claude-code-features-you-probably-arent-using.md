@@ -6,6 +6,8 @@ categories: [development, ai, tools]
 tags: [claude-code, cli, developer-tools, productivity, tips]
 author: Taka Goto
 description: "Four underused Claude Code features that changed my workflow — shell execution, piping, external editor, and file references."
+image: /assets/img/og/four-claude-code-features-you-probably-arent-using.jpg
+redirect_from: /development/ai/tools/2026/03/04/four-claude-code-features-you-probably-arent-using.html
 ---
 
 > **TL;DR**: Claude Code has a lot more surface area than most people use.

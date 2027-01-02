@@ -1,11 +1,14 @@
 ---
 layout: post
 title: "My AI Can't Center an X Button on Mobile"
+seo_title: "Why AI Gets Mobile UI Wrong: Touch Targets and Safe Areas"
 date: 2026-01-22 12:00:00 -0600
 categories: ai mobile development
 tags: [ai, mobile, react-native, ui]
 author: Taka Goto
 description: "AI coding tools get mobile UI wrong in predictable ways. Here's what I've learned about their blind spots with touch targets, safe areas, and thumb ergonomics."
+image: /assets/img/og/my-ai-cant-center-an-x-button-on-mobile.jpg
+redirect_from: /ai/mobile/development/2026/01/22/my-ai-cant-center-an-x-button-on-mobile.html
 ---
 
 Your AI assistant can explain quantum computing, refactor legacy codebases, and write algorithms that would take you hours to figure out. But ask it to center a close button on mobile? You'll spend three prompts watching it guess wrong.

@@ -2,6 +2,7 @@
 layout: page
 title: Now
 permalink: /now/
+description: "What I'm building, writing and learning right now."
 ---
 
 This is a [now page](https://nownownow.com) — a snapshot of what I'm focused on right now. Last updated March 2026.

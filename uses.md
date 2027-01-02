@@ -2,6 +2,7 @@
 layout: page
 title: Uses
 permalink: /uses/
+description: "The hardware, editors, languages and AI tools I use to build, ship and write."
 ---
 
 The tools I use to build, ship, and write. Updated when something actually changes.
